@@ -16,6 +16,8 @@ logger = logging.getLogger(__name__)
 class SpeechRecognizer:
     def __init__(self, settings: Settings):
         self.rate = settings.rate
+        self.beam_size = settings.whisper_beam_size
+
         self.detected_language: str | None = None
         self.language_probability: float = 0.0
 
@@ -23,6 +25,7 @@ class SpeechRecognizer:
             settings.whisper_model,
             device="cpu",
             compute_type="int8",
+            cpu_threads=settings.whisper_cpu_threads,
             local_files_only=True,
         )
 
@@ -61,7 +64,7 @@ class SpeechRecognizer:
             segments, info = self.model.transcribe(
                 samples,
                 language=None,
-                beam_size=5,
+                beam_size=self.beam_size,
             )
 
             text = " ".join(
