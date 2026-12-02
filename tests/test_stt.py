@@ -71,7 +71,7 @@ def test_detects_language(
     call = recognizer.model.transcribe.call_args
 
     assert call.kwargs["language"] is None
-    assert call.kwargs["beam_size"] == 5
+    assert call.kwargs["beam_size"] == recognizer.beam_size
     assert call.args[0].dtype == np.float32
 
 
@@ -132,3 +132,53 @@ def test_transcription_error_resets_language(
     assert recognizer.transcribe(audio_file) is None
     assert recognizer.detected_language is None
     assert recognizer.language_probability == 0.0
+
+def test_optimized_stt_configuration():
+    from unittest.mock import patch
+
+    settings = Settings(
+        whisper_beam_size=3,
+        whisper_cpu_threads=6,
+    )
+
+    with patch(
+        "voice_assistant.stt.WhisperModel"
+    ) as model:
+        recognizer = SpeechRecognizer(settings)
+
+        model.assert_called_once_with(
+            settings.whisper_model,
+            device="cpu",
+            compute_type="int8",
+            cpu_threads=6,
+            local_files_only=True,
+        )
+
+        assert recognizer.beam_size == 3
+
+
+def test_custom_stt_configuration():
+    from unittest.mock import patch
+
+    settings = Settings(
+        whisper_beam_size=1,
+        whisper_cpu_threads=4,
+    )
+
+    with patch(
+        "voice_assistant.stt.WhisperModel"
+    ) as model:
+        recognizer = SpeechRecognizer(settings)
+
+        assert recognizer.beam_size == 1
+
+        assert (
+            model.call_args.kwargs["cpu_threads"] == 4
+        )
+
+
+def test_default_stt_configuration():
+    settings = Settings()
+
+    assert settings.whisper_beam_size == 3
+    assert settings.whisper_cpu_threads == 6

@@ -17,6 +17,9 @@ class Settings:
     whisper_model: str = os.getenv(
         "WHISPER_MODEL", "base"
     )
+    
+    whisper_beam_size: int = 3
+    whisper_cpu_threads: int = 6
 
     ollama_model: str = os.getenv(
         "OLLAMA_MODEL", "qwen2.5:3b"

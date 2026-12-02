@@ -1,0 +1,119 @@
+
+=======================================================
+Beam size: 5 | CPU threads: 0
+Run 1: 0.985 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 2: 0.975 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 3: 0.967 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 4: 0.948 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 5: 0.967 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+
+=======================================================
+Beam size: 1 | CPU threads: 0
+Run 1: 0.883 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 2: 0.881 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 3: 0.881 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 4: 0.876 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 5: 0.860 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+
+=======================================================
+Beam size: 1 | CPU threads: 4
+Run 1: 0.881 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 2: 0.886 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 3: 0.900 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 4: 0.882 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 5: 0.892 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+
+=======================================================
+Beam size: 1 | CPU threads: 6
+Run 1: 0.768 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 2: 0.774 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 3: 0.767 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 4: 0.850 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 5: 0.897 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+
+=======================================================
+Beam size: 1 | CPU threads: 12
+Run 1: 0.820 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 2: 0.819 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 3: 0.807 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 4: 0.808 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 5: 0.822 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+
+=======================================================
+Beam size: 3 | CPU threads: 6
+Run 1: 0.792 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 2: 0.781 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 3: 0.788 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 4: 0.802 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+Run 5: 0.784 s
+Language: en | Confidence: 88.92%
+Text: What is software engineer and why is it important?
+
+=================================================================
+STT BENCHMARK RESULTS
+=================================================================
+Beam    Threads   Mean        Median      Min         Max         
+1       6         0.811       0.774       0.767       0.897       
+3       6         0.789       0.788       0.781       0.802       
+1       12        0.815       0.819       0.807       0.822       
+1       0         0.876       0.881       0.860       0.883       
+1       4         0.888       0.886       0.881       0.900       
+5       0         0.968       0.967       0.948       0.985       
