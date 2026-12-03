@@ -1,10 +1,29 @@
-# Testing and coverage reports
+# Python
+__pycache__/
+*.py[cod]
 .pytest_cache/
 .coverage
 .coverage.*
 htmlcov/
 coverage.xml
 
-# Local AI voice models
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Audio and runtime outputs
+*.wav
+*.mp3
+*.m4a
+*.log
+*.log~
+
+# Local AI models
 models/*.onnx
 models/*.onnx.json
